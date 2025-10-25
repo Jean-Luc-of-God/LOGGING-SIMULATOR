@@ -19,7 +19,7 @@ public class Main {
         //Variable declaration
         String jdbUrl="jdbc:mysql://localhost:3306/logindb";
         String dbName="JeanLucJava";
-        String dbPasword="StrongPass123!";
+        String dbPasword="{Password}";//Make sure to change your password here accordingly to your own mysql password.
 
         System.out.println("BANK OF RULI ");
         System.out.println("------------------");
